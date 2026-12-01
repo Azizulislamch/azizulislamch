@@ -16,7 +16,7 @@
 
 
 
-I'm a passionate **Frontend Developer** from **Bangladesh**, focused on building clean, modern and responsive web applications.
+I'm a passionate **Full-Stack Developer** from **Bangladesh**, focused on building clean, modern and responsive web applications.
 
 I enjoy creating smooth UI experiences, solving programming problems and continuously learning modern technologies.
 
