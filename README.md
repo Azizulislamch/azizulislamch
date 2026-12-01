@@ -29,7 +29,7 @@ I thrive at the intersection of **clean code**, **performance**, and **great use
 ```js
 const azizul: Developer = {
   name: "Azizul Islam",
-  role: "Frontend Developer",
+  role: "Full-Stack Developer",
   location: "Dhaka, Bangladesh",
   languages: ["C", "C++", "JavaScript", "Python", "Java"],
   frontend: ["React", "Next.js", "TypeScript", "Tailwind CSS"],
